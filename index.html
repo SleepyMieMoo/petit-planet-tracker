@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find Petit Planet recipes and keep track of your cooking proficiency.">
+  <title>Petit Planet Dish Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="dishes.js"></script>
+  <script defer src="tracker.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">PETIT PLANET</p>
+      <h1>Dish Tracker</h1>
+      <p>Find a recipe, check its ingredients, and track your proficiency.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="toolbar" aria-label="Recipe filters">
+      <label class="search">Dish or ingredient<input id="query" type="search" placeholder="Try rice or fish"></label>
+      <label>Cooking stage<select id="stage"></select></label>
+      <label>Ingredient grade<select id="grade"></select></label>
+      <label>Buff<select id="buff"></select></label>
+    </section>
+    <div class="status">
+      <p id="count" aria-live="polite"></p>
+      <p id="storage">Progress saves in this browser.</p>
+    </div>
+    <section id="results" aria-label="Dishes"></section>
+    <noscript>Enable JavaScript to filter dishes and track your progress.</noscript>
+  </main>
+  <footer class="wrap">
+    Unofficial fan tracker · <a href="https://gamerant.com/petit-planet-all-recipes-cooking-list-ingredient-discover/">Game Rant recipe list</a> · <a href="https://gamenavi.net/petit-planet/guides/cooking-recipes/">GameNavi cooking data</a>
+  </footer>
+</body>
+</html>
